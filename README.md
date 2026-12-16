@@ -10,12 +10,14 @@
 ## ✨ Features
 
 - 🎮 Native Nintendo Wii application
-- ⌨️ USB keyboard support (BETA)
 - 🔒 HTTPS communication
 - 💬 LendeVerse server integration
 - 🖥️ Custom graphical interface
 
-*⚠️ Some features are still under development.*
+Coming next:
+
+- ⛔ Block option
+- ❗ Report option
 
 ## 🛠️ Built with
 
@@ -26,6 +28,7 @@
 | devkitPPC | Wii compiler |
 | libogc | Wii system libraries |
 | GX | Graphics rendering |
+| wiicurl | HTTPS Connectivity |
 
 ## 📦 Installation
 
